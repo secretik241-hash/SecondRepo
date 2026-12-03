@@ -1,7 +1,23 @@
 {
   "schema": 1,
   "name": "SecondRepo",
-  "description": "My test plugins",
+  "description": "My plugins",
   "author": "secretik241-hash",
-  "plugins": []
+  "homepage": "https://github.com/secretik241-hash/SecondRepo",
+  "plugins": [
+    {
+      "id": "hello_world",
+      "name": "Hello World",
+      "description": "My first plugin",
+      "author": "Igor",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.4.3",
+      "category": ["tools"],
+      "file": "plugins/hello_world.plugin",
+      "sha256": "42f9de68aebbbb66998f05d013543b921836b7bef8a5f83a1b4406d3f3963bca",
+      "size": 475
+    }
+  ]
 }
